@@ -1,1 +1,1 @@
-Welcome to the spring-board wiki!
+오늘의집을 모티브로 한 프로젝트입니다.
